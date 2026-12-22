@@ -1,0 +1,54 @@
+# Kamal Yojana Guide (कमल योजना मार्गदर्शिका)
+
+> Independent, non-government bilingual (Hindi & English) informational guide to Uttar Pradesh's Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana).
+
+Official Government Portal: https://cmkamal.up.gov.in/
+UP CM Helpline (JanSunwai): 1076
+Cyber Fraud Helpline: 1930 (https://cybercrime.gov.in/)
+Last Reviewed: 2026-12-23
+
+## Key Verified Facts
+- Full Name: Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana)
+- Target: ~3 crore eligible women residents of Uttar Pradesh (aged 18–60, one woman per family)
+- Financial Grant: ₹20,000 initial seed funding in two instalments (₹10,000 + ₹10,000)
+- Business Loans: Two-stage interest-free, collateral-free loans — Stage 1 up to ₹5 lakh, Stage 2 ₹5–₹10 lakh (repayable credit, distinct from grant)
+- Key Timeline: Announced Dec 11, 2026; Online portal live Dec 15, 2026; Phase 1 disbursement started Dec 22, 2026
+- Common Search Aliases: CM Kamal Yojana, cmkamal.up.gov.in, CM Kamal Yojana online apply, status check, 10000 kist, 20000 sahayata, UP mahila yojana
+
+## Latest News Summaries (Deduplicated)
+- [First ₹10,000 Instalment Released Under CM Kamal Yojana From Varanasi](https://ddnews.gov.in/) (DD News, 2026-12-22): On December 22, 2026, Prime Minister Narendra Modi initiated the first ₹10,000 DBT transfer to verified women beneficiaries during the Nari Samman Karyakram in Varanasi.
+- [Nearly 2.79 Crore Registrations Recorded; DBT Payouts Rolling Out Sequentially](https://www.livemint.com/) (LiveMint, 2026-12-22): Reports indicate nearly 2.79 crore women have registered across Uttar Pradesh, with ₹10,000 transfers reaching approved Aadhaar-seeded bank accounts sequentially as verification completes.
+- [Launch Event Held at Sampurnanand Sanskrit Vishwavidyalaya Grounds, Varanasi](https://newsonair.gov.in/) (NewsOnAir, 2026-12-22): The official first-instalment launch took place at Varanasi's Sampurnanand Sanskrit Vishwavidyalaya grounds, marking the statewide rollout of initial direct transfers.
+- [How to Receive the Second ₹10,000 Instalment After Initial Payout](https://www.jagranjosh.com/) (Jagran Josh, 2026-12-22): Beneficiaries receive the second ₹10,000 grant after selecting an income-generating business activity and completing the prescribed training and verification steps.
+- [Online Registration & Status Tracking Remain Active After Phase 1 Release](https://testbook.com/news/cm-kamal-yojana-application-status-check-online-offline/) (Testbook, 2026-12-22): Eligible women who have not registered yet can still apply via cmkamal.up.gov.in, while existing applicants can check their approval and payment status online or offline.
+- [UP Targets 3 Crore Women With ₹20,000 Grant & Loans up to ₹10 Lakh](https://www.indiatv.in/) (IndiaTV, 2026-12-22): Uttar Pradesh aims to empower roughly 3 crore women in phase one through ₹20,000 in staged seed support and access to collateral-free, interest-free expansion loans up to ₹10 lakh.
+
+## Hindi Pages (Primary)
+- [CM Kamal Yojana UP: ₹20,000 सहायता, Online Apply, Status और ताज़ा खबरें](https://cm-kamal-yojana-up.vercel.app/): CM Kamal Yojana UP (सीएम कमल योजना) की पूरी आसान हिंदी जानकारी — ₹10,000 पहली किस्त, ₹20,000 sahayata, ₹10 लाख तक लोन, Online Apply (cmkamal.up.gov.in), Status Check, Eligibility व ताज़ा खबरें।
+- [CM Kamal Yojana Eligibility नियम व 1 मिनट जांच टूल](https://cm-kamal-yojana-up.vercel.app/eligibility/): CM Kamal Yojana UP Eligibility check करें सिर्फ 1 मिनट में: 18–60 उम्र, UP वोटर लिस्ट/Form-6, एक परिवार एक महिला, income tax व सरकारी नौकरी नियम (सरल हिंदी व Hinglish गाइड)।
+- [CM Kamal Yojana Documents Checklist (सेव व प्रिंट करें)](https://cm-kamal-yojana-up.vercel.app/documents/): CM Kamal Yojana apply करने के लिए कौन-से documents चाहिए? Aadhaar card, mobile link, Voter ID / Form-6, Ration Card / UP Family ID और DBT bank passbook की प्रिंट होने वाली सूची।
+- [CM Kamal Yojana Online Apply कैसे करें (मोबाइल व CSC गाइड)](https://cm-kamal-yojana-up.vercel.app/apply/): CM Kamal Yojana online apply kaise kare: मोबाइल से cmkamal.up.gov.in पर फॉर्म, जन सेवा केंद्र (CSC) / पंचायत भवन से मदद और BDO → SDM → DM सत्यापन की पूरी आसान प्रक्रिया।
+- [CM Kamal Yojana Status Check व ₹10,000 किस्त की जांच](https://cm-kamal-yojana-up.vercel.app/status/): CM Kamal Yojana status check online cmkamal.up.gov.in पर, PFMS से ₹10,000 kist payment status, CSC/पंचायत ऑफलाइन चेक और rejected form ठीक करने का सरल तरीका।
+- [CM Kamal Yojana: ₹20,000 सहायता बनाम ₹5–₹10 लाख व्यापार लोन](https://cm-kamal-yojana-up.vercel.app/financial-aid/): CM Kamal Yojana में ₹10,000 + ₹10,000 (₹20,000 sahayata) और ₹5 lakh se ₹10 lakh interest-free collateral-free loan में फर्क, छोटे बिजनेस आइडिया और PDF बनाम लाइव अपडेट।
+- [CM Kamal Yojana ताज़ा खबरें (Latest News & Updates)](https://cm-kamal-yojana-up.vercel.app/news/): CM Kamal Yojana UP की ताज़ा खबरें एक जगह: वाराणसी पहली किस्त, 2.79 करोड़ रजिस्ट्रेशन, दूसरी किस्त नियम, status check और Google News अपडेट (हर 5 घंटे में ताज़ा)।
+- [CM Kamal Yojana Scam Alert: फर्जी लिंक, APK और अवैध फीस से बचें](https://cm-kamal-yojana-up.vercel.app/scam-alert/): CM Kamal Yojana के नाम पर आने वाले fake WhatsApp APK, phishing link, QR scam और दलाली से बचें। असली वेबसाइट cmkamal.up.gov.in की पहचान व 1076 / 1930 helpline नंबर।
+- [CM Kamal Yojana FAQ: आम सवाल-जवाब व आसान शब्दकोश](https://cm-kamal-yojana-up.vercel.app/faq/): CM Kamal Yojana UP से जुड़े सभी आम सवालों के आसान जवाब: ₹10,000 kist, ₹20,000 sahayata, last date, housewife apply, husband bank account, helpline 1076 व DBT का मतलब।
+- [हमारे बारे में व संपादकीय नीति (Editorial Policy)](https://cm-kamal-yojana-up.vercel.app/about/): कमल योजना मार्गदर्शिका (स्वतंत्र सूचना पोर्टल) का उद्देश्य, तथ्य-जांच (Fact-Check) प्रक्रिया, स्रोत प्राथमिकता और संपादकीय मानदंड।
+- [गोपनीयता नीति (Privacy Policy)](https://cm-kamal-yojana-up.vercel.app/privacy-policy/): कमल योजना मार्गदर्शिका की गोपनीयता नीति: हम व्यक्तिगत दस्तावेज़ नहीं मांगते, पात्रता टूल फोन में चलता है, और Google AdSense कुकीज़ संबंधी पारदर्शी जानकारी।
+- [अस्वीकरण एवं उपयोग की शर्तें (Disclaimer)](https://cm-kamal-yojana-up.vercel.app/disclaimer/): गैर-सरकारी अस्वीकरण: कमल योजना मार्गदर्शिका का उत्तर प्रदेश सरकार से कोई संबंध नहीं है। डोमेन पारदर्शिता, सटीकता व उपयोग की शर्तें।
+- [संपर्क एवं आधिकारिक सहायता चैनल](https://cm-kamal-yojana-up.vercel.app/contact/): किसी जानकारी में सुधार या सुझाव भेजने के लिए संपादकीय संपर्क। नोट: व्यक्तिगत आवेदन स्टेटस या स्वीकृति के लिए कृपया 1076 पर संपर्क करें।
+
+## English Pages
+- [CM Kamal Yojana (UP): Eligibility, ₹20,000 Grant, Apply & Status Guide](https://cm-kamal-yojana-up.vercel.app/en/): Independent English guide to Uttar Pradesh's Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana): eligibility checker, documents, ₹20,000 grant vs ₹10 lakh loan, online apply & status check.
+- [CM Kamal Yojana Eligibility Rules & Self-Checker](https://cm-kamal-yojana-up.vercel.app/en/eligibility/): Check CM Kamal Yojana UP eligibility rules: age 18–60, UP domicile, voter roll / Form-6, one woman per family, income tax & govt staff exclusions, plus an offline interactive checker.
+- [CM Kamal Yojana Documents Checklist (Save & Print)](https://cm-kamal-yojana-up.vercel.app/en/documents/): Complete document checklist for CM Kamal Yojana UP: Aadhaar with active mobile OTP, UP Voter ID / Form-6, Family ID / Ration Card, Aadhaar-seeded DBT bank passbook, and printing option.
+- [How to Apply for CM Kamal Yojana (Online & Offline)](https://cm-kamal-yojana-up.vercel.app/en/apply/): Step-by-step CM Kamal Yojana UP online application on cmkamal.up.gov.in, Gram Panchayat / CSC / ULB assisted filing, and district verification pipeline (BDO → SDM → DM).
+- [CM Kamal Yojana Status & Payment Check Guide](https://cm-kamal-yojana-up.vercel.app/en/status/): Check CM Kamal Yojana application status online at cmkamal.up.gov.in, verify ₹10,000 DBT credit via PFMS, check offline at CSC/Panchayat, and fix discrepancies.
+- [₹20,000 Grant vs. ₹5–₹10 Lakh Business Loan](https://cm-kamal-yojana-up.vercel.app/en/financial-aid/): Understand CM Kamal Yojana benefits: non-repayable ₹20,000 seed grant (₹10,000 x 2) vs repayable ₹5L + ₹5L interest-free collateral-free loans, micro-business ideas & PDF vs live updates.
+- [Latest News About "CM Kamal Yojana"](https://cm-kamal-yojana-up.vercel.app/en/news/): Latest deduplicated news about Uttar Pradesh's CM Kamal Yojana: Varanasi Phase 1 launch, 2.79 crore registrations, second-instalment rules, and registration updates.
+- [Scam Alert: Avoid Fake Links, APKs & Illegal Fees](https://cm-kamal-yojana-up.vercel.app/en/scam-alert/): Protect your family from fake CM Kamal Yojana WhatsApp APKs, phishing links, QR scams, and illegal agent fees. Learn how to verify cmkamal.up.gov.in and report fraud.
+- [Frequently Asked Questions & Glossary](https://cm-kamal-yojana-up.vercel.app/en/faq/): Answers to 12 frequently asked questions about CM Kamal Yojana UP plus simple definitions of DBT, NPCI Aadhaar Seeding, EPIC, Form-6, e-KYC, Collateral, and BDO/SDM/DM.
+- [About Us & Editorial Policy](https://cm-kamal-yojana-up.vercel.app/en/about/): Learn about Kamal Yojana Guide's independent mission, fact-checking hierarchy, update log, and editorial separation from Google AdSense ads.
+- [Privacy Policy](https://cm-kamal-yojana-up.vercel.app/en/privacy-policy/): Privacy policy explaining zero personal-document collection, client-side tool processing, localStorage usage, and Google AdSense cookies.
+- [Disclaimer & Terms of Use](https://cm-kamal-yojana-up.vercel.app/en/disclaimer/): Non-government disclaimer, domain transparency note, accuracy limitations, and free-access terms for Kamal Yojana Guide.
+- [Contact & Official Support Channels](https://cm-kamal-yojana-up.vercel.app/en/contact/): How to submit factual corrections for Kamal Yojana Guide. For personal application status or approvals, use UP helpline 1076 or cmkamal.up.gov.in.

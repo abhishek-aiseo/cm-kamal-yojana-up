@@ -1,0 +1,69 @@
+{
+  "site_url": "https://cm-kamal-yojana-up.vercel.app",
+  "suggested_vercel_project_name": "cm-kamal-yojana-up",
+  "domain_note": "Vercel hosts free subdomains under *.vercel.app. Avoid using '.gov' in private informational domains to comply with Google misrepresentation/spam policies and Google AdSense guidelines.",
+  "brand_hi": "कमल योजना मार्गदर्शिका",
+  "brand_en": "Kamal Yojana Guide",
+  "publisher_name_hi": "कमल योजना मार्गदर्शिका (स्वतंत्र सूचना पोर्टल)",
+  "publisher_name_en": "Kamal Yojana Guide (Independent Info Portal)",
+  "contact_email": "",
+  "last_updated_iso": "2026-12-23",
+  "last_updated_hi": "23 दिसंबर 2026",
+  "last_updated_en": "December 23, 2026",
+  "official_portal_url": "https://cmkamal.up.gov.in/",
+  "official_mygov_url": "https://up.mygov.in/",
+  "official_pfms_url": "https://pfms.gov.in/",
+  "official_cybercrime_url": "https://cybercrime.gov.in/",
+  "official_pdf_url": "https://getapi.indiatvnews.com/doc/cm-kamal.pdf",
+  "official_helpline": "1076",
+  "cybercrime_helpline": "1930",
+  "ga4_measurement_id": "G-WNP187JZM9",
+  "google_site_verification": "5lGZvN_CQ7cd2Iikc365oerh0uOWUKgnETX3OaifdAQ",
+  "adsense": {
+    "enabled": true,
+    "show_preview_placeholders": false,
+    "client_id": "ca-pub-1501923873940091",
+    "slots": {
+      "top_banner": "",
+      "in_article_mid": "",
+      "in_article_bottom": ""
+    }
+  },
+  "sources": [
+    {
+      "name_hi": "आधिकारिक सीएम कमल योजना पोर्टल",
+      "name_en": "Official CM Kamal Yojana Portal",
+      "url": "https://cmkamal.up.gov.in/",
+      "type_hi": "प्राथमिक सरकारी स्रोत",
+      "type_en": "Primary Government Source"
+    },
+    {
+      "name_hi": "उत्तर प्रदेश MyGov पोर्टल",
+      "name_en": "Uttar Pradesh MyGov Portal",
+      "url": "https://up.mygov.in/",
+      "type_hi": "सरकारी मंच",
+      "type_en": "Government Platform"
+    },
+    {
+      "name_hi": "योजना विस्तृत विवरण PDF (प्रारंभिक दस्तावेज़)",
+      "name_en": "Scheme Detailed PDF (Early Document)",
+      "url": "https://getapi.indiatvnews.com/doc/cm-kamal.pdf",
+      "type_hi": "संदर्भ दस्तावेज़",
+      "type_en": "Reference Document"
+    },
+    {
+      "name_hi": "विकासपीडिया — UP कल्याण योजनाएं",
+      "name_en": "Vikaspedia — UP Welfare Schemes",
+      "url": "https://schemes.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-uttar-pradesh/cm-kamal-yojana-of-uttar-pradesh-state?lgn=en",
+      "type_hi": "सार्वजनिक ज्ञान मंच",
+      "type_en": "Public Knowledge Portal"
+    },
+    {
+      "name_hi": "टेस्टबुक — आवेदन स्टेटस गाइड",
+      "name_en": "Testbook — Application Status Guide",
+      "url": "https://testbook.com/news/cm-kamal-yojana-application-status-check-online-offline/",
+      "type_hi": "सहायक समाचार संदर्भ",
+      "type_en": "Secondary News Reference"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kamal Yojana Guide">
+  <rect width="64" height="64" rx="16" fill="#C2410C"/>
+  <circle cx="32" cy="30" r="18" fill="#FFF7ED" fill-opacity="0.16"/>
+  <path d="M32 14C27 22 25 30 32 42C39 30 37 22 32 14Z" fill="#FFFFFF"/>
+  <path d="M32 42C24 38 17 31 15 22C23 23 29 30 32 42Z" fill="#FED7AA"/>
+  <path d="M32 42C40 38 47 31 49 22C41 23 35 30 32 42Z" fill="#FED7AA"/>
+  <path d="M16 46C22 43 42 43 48 46C43 50 21 50 16 46Z" fill="#FDE68A"/>
+</svg>

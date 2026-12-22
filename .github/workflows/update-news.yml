@@ -1,0 +1,39 @@
+name: Update CM Kamal Yojana News (Every 5 Hours)
+
+on:
+  schedule:
+    - cron: "0 */5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch unique latest news from Google News RSS
+        run: python3 scripts/fetch_news.py
+
+      - name: Rebuild static site
+        run: python3 build.py
+
+      - name: Commit & push if new unique stories were added
+        run: |
+          git config user.name "news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [[ -n $(git status --porcelain) ]]; then
+            git add src/data/latest_news.json src/data/news_history.json dist/
+            git commit -m "chore(news): update unique CM Kamal Yojana news"
+            git push
+          else
+            echo "No new unique news to commit."
+          fi

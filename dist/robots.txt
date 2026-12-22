@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cm-kamal-yojana-up.vercel.app/sitemap.xml
