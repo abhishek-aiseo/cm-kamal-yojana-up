@@ -78,10 +78,13 @@ def fetch_rss(url: str) -> list[dict]:
             pub_date = dt.date.today().isoformat()
 
         summary = strip_html(desc_raw)
-        if len(summary) > 190:
+        if source and summary.endswith(source):
+            summary = summary[: -len(source)].strip(" -|")
+        # If Google News RSS just repeats the headline verbatim, avoid redundant card copy
+        if not summary or is_similar(summary, [title], threshold=0.6) or len(summary) < 35:
+            summary = f"{source} पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
+        elif len(summary) > 190:
             summary = summary[:187].rsplit(" ", 1)[0] + "..."
-        if not summary or summary.lower() == title.lower():
-            summary = f"{source} की इस रिपोर्ट में CM Kamal Yojana से जुड़ा ताज़ा अपडेट पढ़ें।"
 
         if title and link:
             out.append({

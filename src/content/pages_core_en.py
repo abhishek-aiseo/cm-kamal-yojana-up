@@ -8,7 +8,7 @@ PAGES_CORE_EN = [
         "title": "CM Kamal Yojana UP 2026 — Eligibility, ₹20,000 Grant, Apply & Status Guide",
         "meta_desc": "Independent English guide to Uttar Pradesh's Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana): eligibility checker, documents, ₹20,000 grant vs ₹10 lakh loan, online apply & status check.",
         "h1": "CM Kamal Yojana (UP): Eligibility, ₹20,000 Grant, Apply & Status Guide",
-        "hero_badge": "✓ Facts reviewed as of December 22, 2026",
+        "hero_badge": "✓ Facts reviewed as of {{UPDATED_DATE}}",
         "lead": "A clear, jargon-free English guide to Uttar Pradesh's Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana). Built for women, families, students, and CSC helpers who want verified details without rumors or scam links.",
         "breadcrumb_label": "Home",
         "show_sources": True,
@@ -20,8 +20,8 @@ PAGES_CORE_EN = [
 
 <div class="kpi-grid" aria-label="Key scheme figures">
   <div class="kpi-card">
-    <div class="kpi-value">~3 Crore</div>
-    <div class="kpi-label">Target women beneficiaries (Phase 1)</div>
+    <div class="kpi-value">3 Cr+</div>
+    <div class="kpi-label">Registrations (~1 Cr paid Phase 1)</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-value">₹20,000</div>
@@ -59,7 +59,55 @@ PAGES_CORE_EN = [
     <h3>First Instalment (₹10,000) Disbursement Began</h3>
     <p>DBT transfers for the first ₹10,000 instalment began from a launch event in Varanasi into beneficiaries' Aadhaar-seeded bank accounts.</p>
   </li>
+  <li>
+    <span class="timeline-date">December 23–24, 2026</span>
+    <h3>3 Crore+ Registrations & District Rollouts Underway</h3>
+    <p>Reports from DD News and Dainik Bhaskar confirm over 3 crore registrations statewide, with roughly 1 crore approved women receiving Phase 1 DBT payouts as district transfers accelerate.</p>
+  </li>
 </ol>
+
+<section class="trending-section" aria-labelledby="trending-heading">
+  <h2 id="trending-heading">🔥 Trending & Rising Queries (December 24, 2026)</h2>
+  <p style="margin-top:0;color:var(--ink-muted);font-size:0.95rem;">Direct, verified answers to the six questions trending fastest across Uttar Pradesh right now:</p>
+  <div class="trending-grid">
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>₹10,000 not credited yet?</h3>
+      <p>Payouts are rolling out in batches. Check whether your bank account has active <strong>NPCI Aadhaar seeding (DBT mapping)</strong> — inactive mapping is the top cause of failed transfers.</p>
+      <a href="/en/status/">Check DBT & PFMS steps →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>Form Pending or Rejected — should I re-apply?</h3>
+      <p>Do <strong>not</strong> submit a duplicate application if your status says Submitted or Pending. For Rejected forms, review the exact remark first and follow official correction notices.</p>
+      <a href="/en/status/">View rejection fix table →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>When is the 2nd ₹10,000 instalment released?</h3>
+      <p>The second instalment follows selecting a micro-enterprise activity and completing the prescribed training and department verification after Phase 1.</p>
+      <a href="/en/financial-aid/">Compare Phase 1 & Phase 2 →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Trending</span>
+      <h3>Is there a static Beneficiary List PDF?</h3>
+      <p>No standalone static PDF list has been published. Avoid fake WhatsApp APK lists and verify real-time status directly on <strong>cmkamal.up.gov.in</strong>.</p>
+      <a href="/en/scam-alert/">Avoid fake list APKs →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Portal Error</span>
+      <h3>Facing “Data Save Error” or OTP delays?</h3>
+      <p>Heavy traffic causes timeouts during peak hours. Try early morning or late evening, clear browser cache, and double-check Aadhaar/Voter ID name matches.</p>
+      <a href="/en/apply/">See online & CSC options →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Trending</span>
+      <h3>What is the last date to apply?</h3>
+      <p>No official closing date has been announced despite social-media rumours. Eligible women can continue registering via the official portal.</p>
+      <a href="/en/eligibility/">Check eligibility first →</a>
+    </article>
+  </div>
+</section>
 
 <h2>Explore Every Topic</h2>
 <div class="card-grid cols-3">

@@ -329,10 +329,11 @@ def render_page(cfg: dict, lang: str, page: dict, news_data: dict) -> str:
     overview_html = render_overview_band(lang) if page.get("is_home") else ""
 
     if page.get("is_home"):
+        hero_badge = page["hero_badge"].replace("{{UPDATED_DATE}}", updated_text)
         main_open = f"""
 <section class="hero">
   <div class="container">
-    <span class="hero-badge">{html.escape(page["hero_badge"])}</span>
+    <span class="hero-badge">{html.escape(hero_badge)}</span>
     <h1>{html.escape(page["h1"])}</h1>
     <p class="hero-lead">{html.escape(page["lead"])}</p>
     <div class="hero-cta-row">

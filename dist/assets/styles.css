@@ -1052,6 +1052,60 @@ details.faq-item[open] summary::after {
   .mobile-quickbar { display: none; }
 }
 
+/* ---- Trending & Rising Queries ---- */
+.trending-section {
+  margin: 28px 0;
+}
+.trending-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+@media (min-width: 720px) {
+  .trending-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.trending-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--amber);
+  border-radius: var(--radius-sm);
+  padding: 15px 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.trending-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--amber);
+  background: var(--amber-soft);
+  border: 1px solid var(--amber-border);
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+.trending-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--ink-strong);
+}
+.trending-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink);
+  line-height: 1.6;
+}
+.trending-card a {
+  margin-top: auto;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+}
+
 /* ---- Latest News Section ---- */
 .news-section {
   margin: 28px 0;

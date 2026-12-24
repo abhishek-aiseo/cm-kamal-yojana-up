@@ -9,7 +9,7 @@ PAGES_CORE_HI = [
         "meta_desc": "CM Kamal Yojana UP (सीएम कमल योजना) की पूरी आसान हिंदी जानकारी — ₹10,000 पहली किस्त, ₹20,000 sahayata, ₹10 लाख तक लोन, Online Apply (cmkamal.up.gov.in), Status Check, Eligibility व ताज़ा खबरें।",
         "h1": "CM Kamal Yojana UP: ₹20,000 सहायता, Online Apply, Status और ताज़ा खबरें",
         "keywords": "CM Kamal Yojana, cm kamal yojana UP, cmkamal.up.gov.in, CM Kamal Yojana online apply, status check, 10000 kist, 20000 sahayata, eligibility, required documents, UP mahila yojana, सीएम कमल योजना",
-        "hero_badge": "✓ 22 दिसंबर 2026 तक सत्यापित जानकारी",
+        "hero_badge": "✓ {{UPDATED_DATE}} तक सत्यापित जानकारी",
         "lead": "उत्तर प्रदेश सरकार की ‘मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना’ (CM Kamal Yojana) से जुड़ी हर जरूरी बात सरल हिंदी में। यह गाइड छोटे शहरों और गांवों की महिलाओं व उनके परिवारों के लिए बनाई गई है ताकि सही जानकारी मिले और कोई दलाल या ठग फायदा न उठा सके।",
         "breadcrumb_label": "होम",
         "show_sources": True,
@@ -21,8 +21,8 @@ PAGES_CORE_HI = [
 
 <div class="kpi-grid" aria-label="योजना के प्रमुख आंकड़े">
   <div class="kpi-card">
-    <div class="kpi-value">~3 करोड़</div>
-    <div class="kpi-label">लक्षित महिला लाभार्थी (प्रथम चरण)</div>
+    <div class="kpi-value">3 करोड़+</div>
+    <div class="kpi-label">पंजीकृत महिलाएं (~1 करोड़ को पहली किस्त जारी)</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-value">₹20,000</div>
@@ -60,7 +60,55 @@ PAGES_CORE_HI = [
     <h3>प्रथम किस्त (₹10,000) का वितरण प्रारंभ</h3>
     <p>वाराणसी में आयोजित कार्यक्रम से पात्र महिलाओं के आधार-सीडेड बैंक खातों में DBT द्वारा पहली किस्त भेजने की शुरुआत हुई।</p>
   </li>
+  <li>
+    <span class="timeline-date">23–24 दिसंबर 2026</span>
+    <h3>3 करोड़+ रजिस्ट्रेशन व जिला-स्तरीय भुगतान तेज</h3>
+    <p>DD News व दैनिक भास्कर की रिपोर्टों के अनुसार राज्य में 3 करोड़ से अधिक पंजीकरण हो चुके हैं, और लगभग 1 करोड़ महिलाओं तक DBT के जरिए ₹10,000 पहुंचने शुरू हुए हैं।</p>
+  </li>
 </ol>
+
+<section class="trending-section" aria-labelledby="trending-heading">
+  <h2 id="trending-heading">🔥 आज के ट्रेंडिंग व सबसे ज़्यादा पूछे जा रहे सवाल (24 दिसंबर 2026)</h2>
+  <p style="margin-top:0;color:var(--ink-muted);font-size:0.95rem;">गूगल और यूपी के छोटे शहरों में इस समय लोग ये 6 सवाल सबसे ज़्यादा खोज रहे हैं — हर सवाल का सीधा और सही जवाब नीचे देखें:</p>
+  <div class="trending-grid">
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>₹10,000 खाते में नहीं आए (Paisa nahi aaya)?</h3>
+      <p>घबराएं नहीं — पैसा बैच में भेजा जा रहा है। अपना <strong>NPCI Aadhaar Seeding / DBT Status</strong> बैंक में जरूर जांचवाएं क्योंकि सबसे ज़्यादा भुगतान इसी वजह से अटकता है।</p>
+      <a href="/status/">DBT व PFMS स्टेटस चेक तरीका →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>फॉर्म Rejected या Pending — क्या दोबारा भरें?</h3>
+      <p><strong>Submitted / Pending</strong> दिखने पर दूसरा फॉर्म बिल्कुल न भरें (डुप्लीकेट से वेरिफिकेशन रुक सकता है)। <strong>Rejected</strong> होने पर पहले कारण पढ़ें और आधिकारिक नोटिस का इंतजार करें।</p>
+      <a href="/status/">Rejection कारण और समाधान →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Rising Query</span>
+      <h3>दूसरी ₹10,000 किस्त (2nd Installment) कब मिलेगी?</h3>
+      <p>पहली किस्त मिलने के बाद लाभार्थी को अपना छोटा काम या बिजनेस चुनना होगा। निर्धारित कौशल प्रशिक्षण व वेरिफिकेशन पूरा होने पर दूसरी किस्त जारी होगी।</p>
+      <a href="/financial-aid/">₹20,000 व लोन की पूरी शर्तें →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Trending</span>
+      <h3>CM Kamal Yojana Beneficiary List PDF कहाँ है?</h3>
+      <p>अब तक सरकार ने कोई अलग स्टैटिक PDF लिस्ट जारी नहीं की है। फर्जी WhatsApp APK लिस्ट से बचें और सीधे <strong>cmkamal.up.gov.in</strong> पर अपना रीयल-टाइम स्टेटस देखें।</p>
+      <a href="/scam-alert/">फर्जी लिस्ट व APK से बचें →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Portal Error</span>
+      <h3>cmkamal.up.gov.in “Data Save Error” या OTP नहीं आ रहा?</h3>
+      <p>भारी ट्रैफिक के कारण दोपहर में दिक्कत आ सकती है। सुबह जल्दी या रात में फॉर्म भरें, ब्राउज़र कैश साफ़ करें और आधार-वोटर स्पेलिंग एक जैसी रखें।</p>
+      <a href="/apply/">आसान आवेदन व CSC विकल्प →</a>
+    </article>
+    <article class="trending-card">
+      <span class="trending-tag">Trending</span>
+      <h3>CM Kamal Yojana Last Date 2026 क्या है?</h3>
+      <p>सोशल मीडिया की अफवाहों पर भरोसा न करें — सरकार द्वारा आवेदन बंद करने की अभी तक <strong>कोई अंतिम तिथि (Last Date)</strong> घोषित नहीं की गई है।</p>
+      <a href="/eligibility/">पात्रता जांचें और Apply करें →</a>
+    </article>
+  </div>
+</section>
 
 <h2>आपको क्या जानना है? सीधे चुनें</h2>
 <div class="card-grid cols-3">
