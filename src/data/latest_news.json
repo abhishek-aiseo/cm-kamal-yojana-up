@@ -1,11 +1,51 @@
 {
-  "last_refreshed_iso": "2026-12-26T16:53:55+05:30",
-  "last_refreshed_hi": "26 Dec 2026, 04:53 PM IST",
-  "last_refreshed_en": "December 26, 2026, 04:53 PM IST",
+  "last_refreshed_iso": "2026-12-27T00:44:39+05:30",
+  "last_refreshed_hi": "27 Dec 2026, 12:44 AM IST",
+  "last_refreshed_en": "December 27, 2026, 12:44 AM IST",
   "google_news_url_hi": "https://news.google.com/search?for=cm+kamal+yojana&hl=hi&gl=IN&ceid=IN%3Ahi",
   "google_news_url_en": "https://news.google.com/search?for=cm+kamal+yojana+uttar+pradesh&hl=en-IN&gl=IN&ceid=IN%3Aen",
   "google_trends_url": "https://trends.google.com/explore?geo=IN&q=cm%2520kamal%2520yojana&date=now%204-h",
   "items": [
+    {
+      "id": "05effe41cb86",
+      "published_date": "2026-12-26",
+      "source": "AajTak",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnJQNkVlVkFDNEpoOVkzSlVLOE9GMGU2d0dpejBFbG1xbHdpT0FqZDd2NHpnYjRkUXFMSVhNMXJNR0l6YndXd2YtblpSS2JnTE14OUl5Y0JNUkcyczZqNW9nXzlRanpEYVZJYVA1QWdPanlFNHVwR21aRlBpb3BUY0dncG9LbG56VkRqdEFFb3RGOFphNnNiNl9yWWhMcHBrOWJESWpLWXpfeEFYX0tvbTVXVkFHMDAwZmdyOWNZVmhwLU9p0gHKAUFVX3lxTE1CSW1pck5xUy1KaEs4dDhUT21Nb2V2UVZ3eFpBaXR4bnF3a3JfY0FoUkhabUJQTTFURnlnYXNGNEdYM05WUkloeWVsV3J1Q1FfVDRTM0F6VW1URm5oaGVDNUF4aGJrT0U4NlhVSEV2V3p2Q21NTEtEN1ZQc1JXZG9lQ1ktb01yNEZBSDlkeE9pOXphMW4tak1wOVZmLUpQYVdtVVlMZk9QRmRQTTdOT2EtMUZNZjVPVGdUcXBXa25yc195Wi0zaXdFTkE?oc=5",
+      "title_hi": "CM कमल योजना: ₹10000 नहीं आए? कहां फंसा है आपका आवेदन, दिखने लगा स्‍टेटस",
+      "summary_hi": "CM कमल योजना: ₹10000 नहीं आए? कहां फंसा है आपका आवेदन, दिखने लगा स्‍टेटस AajTak CM Kamal Yojana Status Check: सीएम कमल योजना में बड़ा अपडेट, छोटी कमियों पर रद्द नहीं होगा आवेदन, अब जल्द...",
+      "title_en": "CM Kamal Yojana application status check online: How to check if ₹10,000 first instalment is credited to your account",
+      "summary_en": "Livemint पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
+    },
+    {
+      "id": "59bca6d9f63e",
+      "published_date": "2026-12-26",
+      "source": "NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUERhU3BWaXNSazFmRk96TXlCMi1OZnRiaWVyT2JvSS13OTdaTFdtRzk5NV9HQlY4ZDlSdmg1N2V3TVdBWjVYZE0tWXAxbkxORjlyM3hWLWRyMWNsMlhDd1h3MENRZ01RRXlHNUtxUlV5bnJoeDc1RFdOMUlLc1J1QjI5d2ZXU2V3WmVrSmZCdFVpeGVKSmJ2dzBZYW1Ib0xVLVVQYWxPaFJ1YUk0bkpyMmprYzNIRG8wYmVsc0lucTR1R0IzU3NLVDlLdXpuWGsyMmxJ?oc=5",
+      "title_hi": "सीएम कमल योजना का फॉर्म हो रहा है रिजेक्ट? आधार e-KYC, वोटर आईडी और DBT से जुड़ी ये 4 गलतियां तुरंत सुधारें",
+      "summary_hi": "NDTV India पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
+      "title_en": "UP CM Kamal Yojana Registration: Who gets Rs 20,000 and how to apply?",
+      "summary_en": "The Indian Express पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
+    },
+    {
+      "id": "6f4d25098dc5",
+      "published_date": "2026-12-25",
+      "source": "ABP News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzRIRnBZV0tObFlzaVhwelRSam51OW9jZEt0ZFU0UEJqeU03TERMRkg5cFY4SXUzN3RqbkduUkgyOGhyZlBxbWRNUndjNjItZnpUYVU4RlJGc0NZMm9xcTFPWHF1dzBkRE1oSGRKZklVRGRiZUJJUExVRzFoXzFRalN1anZkYkx4WjlPNHlIZTZTVUFIQnVNbDZqY1BfckFyOERVdDkxM0g2b1RrblJUc1BOSEFmZ1hBNjBoM2NtdzJFc2pjcWVjUWxpdFRsemZDcWViTjZzOUlXRm5I0gHiAUFVX3lxTE80MTNvQ3JSdDZPeDVVaTFhS0RMWEIxaUMtY1htY09QdmVTRTgxa2VCRGZqaE04Yzcwa3lESlFXeGZXTlcxbkNHS3AtMGNuVFlNNExUWE1vYVN3a1F1dzE2Yk8tMGNXWWdyYzVTRUdmeU9rX0NLdGlDVVJta3l0R09tOEg2Y29Yb3BSMUYwYXAtRlV2VGZQeWQycEJIVjVJNGVBbnFOME9BMFczcndTdkxVa1paYm0wYkNLX3U0bzBtOFNfM081UWZNaTRyVFBGeGdQNEpkbTd5azJuNlVRNFNFR1E?oc=5",
+      "title_hi": "CM Kamal Yojna: गलत डॉक्युमेंट्स लगाकर लिया कमल योजना का पैसा, जानें कितनी मिलेगी सजा?",
+      "summary_hi": "ABP News पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
+      "title_en": "What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know",
+      "summary_en": "The Hindu पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
+    },
+    {
+      "id": "8fd5e3789fc4",
+      "published_date": "2026-12-26",
+      "source": "Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlVjM2RnekRtVWxsU095aDFwTnBVTmRzOUhvZTJxT25jeFpDc1UyeDA1S1dPbVF4RHEwczlLVmVGRTB3MFBLdnlNUnFXOTVzQUdpSTVjOUI0ODN1enVTSG5BcHpsUGFLX04ySHpVX2tPaEN4c2lydFhlNFUyRUdmR1huYWVCM0VDMEtnNkpkUHhhTlZ4eG9rcW1DckExWG5LcVphb1ExTTV3UG9qblFmN1AtSUZyYk51NHBUS3l6YThYSC1CNW5fUNIB1gFBVV95cUxQYXR1T1hJVVdpZVBFa0tpc2Jsd1dldWRFS0xrcGFxT19fWERKLTN1WFdyZkRCeFRrU2VIQU9GWnA5ZEtLOXg4eU84WWhuTTFoeHYtMmNiMEhPMEhCYUcxRFpLQ0VoOEh1WVh2V1lPVm8tYzJqS1lyVTJrN0lBdFpFdGlYc1RjT2xQV2V1Z3JjSGhzTlJaUklYUjZRMy13TzVIYWUxVEFsbUJtYkJyYTU0S2lfNDdlR1p4d0hoR2d0cHpNX29KSWVaUVphX3Fvb3FheUYwQ1NR?oc=5",
+      "title_hi": "CM कमल योजना की किस्त के नाम पर हो सकती है ठगी, फर्जी वेबसाइट से लेकर OTP कॉल तक, इन 5 बातों का रखें ध्यान",
+      "summary_hi": "Navbharat Live पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
+      "title_en": "Rs 20,000 grant for 3 crore women, loans up to Rs 10 lakh, says Yogi Adityanath",
+      "summary_en": "The Indian Express पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
+    },
     {
       "id": "0eff9ee53017",
       "published_date": "2026-12-26",
@@ -45,46 +85,6 @@
       "summary_hi": "Jagran Josh पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
       "title_en": "CM Kamal Yojana application status check online: How to check if ₹10,000 first instalment is credited to your account",
       "summary_en": "Livemint पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
-    },
-    {
-      "id": "d56ec5628f3d",
-      "published_date": "2026-12-25",
-      "source": "Jagran",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGkwMjVJVDliTng5NGFhMnJsQ2Jvcl9nYnFoYnRmQjBVOWNnYjlfSGdTVkpSOWhxU1lNNWQ4R1o2dmZFMGZOS2cyRFZIdU5XMVlvMnBfNl9hb2ZfUi1VeFpTck1yQXpnMzZlYi03aHBNSTBwWXN1YTQ3Qzl2ejQ3dGkwYkhxNU9xeVJWb3V0VXdmVXZHTTdqR0p6WW9maFlsZERIMmZySjdkcXRLOFdvdHdQRUM3QUtrWUE0TkRwVlVPbDIyLTRrU3ZNRTJlX1RpZjJLSkNTRnl4WWpnbXJfQmxrc0VxNWFC?oc=5",
-      "title_hi": "CM Kamal Yojana: जानें कब है यूपी सीएम कमल योजना की अंतिम तिथि, फतेहपुर में फैमिली आईडी से आवेदनों का सत्यापन - cm kamal yojana deadline update family id verification process explained for women applicants",
-      "summary_hi": "Jagran पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
-      "title_en": "UP CM Kamal Yojana Sets New Record: Registrations Cross 3 Crore, 1 Crore Women Receive First ₹10,000 Instalment",
-      "summary_en": "Jagran Josh पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
-    },
-    {
-      "id": "19de0f9d5e03",
-      "published_date": "2026-12-26",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYVlKWjlheEY4dmdtWVdRYjl3cHIwcm1Wemw2Z1VqdC1LQlRHWkwtUTZSNndSandqMkpwSnFwRjd1TjFvb1RIOHFaazN2X3E5N2t4VklqYUU5ZkhQOTFTbEpVaFdRVF93T21TbEdKX3NLS1RHX2IzQWdKcnNqSzdnMGw5bXAzXzcwamRlb1NFbkRVajRWNlF2cTczY1NpckZrdjlnRk81X2tfQVNELTJQbUtySE14bm9JclFuR1lETDZYbldjaWplamRuX0hPdm10QkkwQUdoRmJBOG5CUVh5TGlRcG9qcTl6UklGTmNxZlFxS2ZU0gH7AUFVX3lxTE1sRjJpTlRsOXRnZnl5QXNHTkdlcDh0VjdFbHdmU0ZYNFZXVVpFM2ZwamFwZGFvd2hiYjFTRnQ4dW5UclB5Nm1CSlh1S2dKVXFYMTNUVndVZDc3WmkxbU9FYXJSVkdXYk8zd1JySndXYnNMWEt2ZlRiS3pzTzk5dDZ3MkZrbC1OTVZPd2FPb2hES3kxMm9iOHVNYW5yQTR1bnRHM2dXWHNFUk4xYklRSG9VMVdQUFl3NWJWVlJsQVlEN2hJMmpKYzhkMkpic0YtQWVKNnJiSGE5U0JJYlo4SDRGUTVUc2JNb3FwWkptR2VxdTVSc25ibUJhNUhV?oc=5",
-      "title_hi": "सीएम कमल योजना: 10,000 रुपये की पहली किस्त क्यों रुकी? जानें पैसा न आने की असली वजह!",
-      "summary_hi": "Jagran Josh पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
-      "title_en": "CM KAMAL Yojana 2026: 42 Most Important Questions On First Instalment, Payment Status, Application, Eligibility, Business Loans, Verification and More",
-      "summary_en": "Jagran Josh पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
-    },
-    {
-      "id": "f2e2b566305e",
-      "published_date": "2026-12-26",
-      "source": "Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOajRjUHVzbTdWVTBiaXVia2puM2VYWUduQ0hpSHJfakJUdWgyTE13eWNJTFppWEliT3hLcWJHZFRpMWlxVlVtYV9xU3F0UnRVM0JxZWVNSDhseThIaDJLbENjRXV5LUNUWlJ0cktjSXhZeEZrYlE5SEZqcFJZbm9pU1Y4N29uSkd2LS1LcXMwekZMWUtxUHpINDlNRGhSbTR2NGRua21EUk5EbG50aG45S1MyV3J6YXQ4VEJrQnl1OE5wZkw0SzJNaEZlOUsyVm12c0k5cng5ZV9uZUd4OUd4TGxlVWYxLWFqZmpSMFZVekjSAfYBQVVfeXFMT1pzM0VBUUJMV0JNTFNGR3llSS05aFNmU2ViSlM4bDJaZ3B6X05mZTJnOWp5OEZtaHg4Y2dZdExJLW9UTmNHVE14UlRIQ2lYUGFJQ3gzOFZHTzREQlBQT2pjLWg0VEhjRHFEOEFFUXlDVmdheWNZQ1Y4aVB5M0FYd3NZandfYTFtRXBuX1FVdVBjUDZUQzBsR3Nab3VJNGNtYnRGYlc2WWZZY1p3ajlRMTR2OFFDYm02djNzRC1VSWo0TGtXUXg3ZDhqZlR0MVQ0UmdXRERIOThKR0dzRm9RekkzNzdWRW1tQmZwRnNQU2NrRGdBZmln?oc=5",
-      "title_hi": "सीएम कमल योजना: बीडीओ या एसडीएम के पास तो नहीं अटका आवेदन, ऐसे चेक करें 10 हजार रुपये का स्टेटस",
-      "summary_hi": "Amar Ujala पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
-      "title_en": "UP govt launches CM KAMAL Yojana to promote women’s entrepreneurship | Akashvani News",
-      "summary_en": "News On AIR पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
-    },
-    {
-      "id": "2fa3d6365770",
-      "published_date": "2026-12-26",
-      "source": "Prabhat Khabar",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0JDOWg0SER5S2sxZGwzMGlxSHVudmlOVE9jQVhHeUJLdHVobExXX1RhajFHSFF2QlZ2TFEyMGR1MkU4VjRpeGNtYUdCUTZTYVRsR0RXOEFvcC1PUlRGeE9BRnFrYmVPbDAtZTVmS21pNXZKNnNONjI4Nkw3TUZZTWRtUjJUZWliM0dBYnZfbm0xdDQ1cFdQdS1iR1EwRmtJQ3dsMVN5elItNTlMYzZYRHgxZXrSAboBQVVfeXFMUFIwbEVjUE1TNnpVRVdkSnplTXpSelNMeFRlZXJrUDhzM3p4Q0RHdnJKUVNubHVsMXIzWDUxSWhDMXFsa2FjZnh3U21ZU0JnT2RuMFNzTksxR1FkLUdFWDl1NmF5X3Rtcnk4NjVuY0h2OUVDUEpJOWs0M19sNVJ2OVNjcHlWWjNpRGtraFRjVWRIbXhaZkVzVG5TLU5VeE5tRHBvbzRJUDNQZlBXR3dFM2RqR2Vzd25kZkxR?oc=5",
-      "title_hi": "CM Kamal Yojana Survey: सीएम कमल योजना से BJP को कितना फायदा? महिला वोटरों का बदला रुझान, सर्वे में चौंकाने वाला खुलासा",
-      "summary_hi": "Prabhat Khabar पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।",
-      "title_en": "What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know",
-      "summary_en": "The Hindu पर प्रकाशित CM Kamal Yojana से जुड़ी यह ताज़ा रिपोर्ट पढ़ें।"
     }
   ]
 }
